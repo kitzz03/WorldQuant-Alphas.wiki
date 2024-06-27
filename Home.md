@@ -9,6 +9,8 @@ Happy adding alphas!!
 Here's a sample wiki code:
 
 1. **Create a new page** (green button)
+![image](https://github.com/kitzz03/WorldQuant-Alphas/assets/122742809/c2cdb009-3c1b-4511-ad85-ce33a75640ea)
+
 
 2. **Your Alpha Code**
 
