@@ -14,7 +14,7 @@ Here's a sample wiki code:
 
 3. **Graph of PnL**
 
-4 . **IS Testing Scores**
+4. **IS Testing Scores**
 
 5. **Settings**
 
