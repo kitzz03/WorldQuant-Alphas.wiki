@@ -1,5 +1,8 @@
 # Welcome to the WorldQuant-Alphas wiki!
 
+### Use this sheet to give ratings to the added alphas and add your new alpha to the sheet as well.
+https://docs.google.com/spreadsheets/d/1G8RhP9fYvgOvN_xzc1b7oQVinGXI3WaxT2O0fJpluLE/edit?gid=0#gid=0
+
 You can add the alpha expressions along with their graph, IS tests, and settings in this wiki.
 
 All the alphas would be available in the right-hand side under the wiki page to view and edit.
