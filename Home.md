@@ -16,12 +16,12 @@ a = group_neutralize(trade_when(volume > adv20 , m , - 1),group);
 trade_when(ts_rank(volume,5)>0.55  && rank(ts_backfill(vec_avg(nws12_mainz_range),252))<0.9,a,-1)
 
 **Graph of PnL**
-![Graph](<https://github.com/kitzz03/WorldQuant-Alphas/assets/122742809/8b31de5f-343e-4d5f-917b-57b97cf7adb0>)
+![Graph](https://github.com/kitzz03/WorldQuant-Alphas/assets/122742809/)
 
 **IS Testing Scores**
-![IS](https://github.com/kitzz03/WorldQuant-Alphas/assets/122742809/e151d8ec-6f2c-4a7c-97c2-eba7f761d890)
+![IS](https://github.com/kitzz03/WorldQuant-Alphas/assets/122742809/)
 
 **Settings**
-![Settings](https://github.com/kitzz03/WorldQuant-Alphas/assets/122742809/23f707af-e6ee-49a4-8d7e-e39064bcbc62)
+![Settings](https://github.com/kitzz03/WorldQuant-Alphas/assets/122742809/)
 
 **NOTE:** Directly copy and paste your image.
