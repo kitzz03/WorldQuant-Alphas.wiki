@@ -8,15 +8,15 @@ Happy adding alphas!!
 
 Here's a sample wiki code:
 
-**<Your Alpha Code>**
+**Your Alpha Code**
 
-**<Graph of PnL>**
+**Graph of PnL**
 ![Graph](link)
 
-**<IS Testing Scores>**
+**IS Testing Scores**
 ![IS](link)
 
-**<Settings>**
+**Settings**
 ![Settings](link)
 
 **NOTE:** Directly copy (Ctrl+C) and paste (Ctrl+V) your image.
