@@ -4,4 +4,4 @@ You can add the alpha expressions along with their graph, IS tests, and settings
 
 All the alphas would be available in the right-hand side under the wiki page to view and edit.
 
-Happy adding alphas
+Happy adding alphas!!
