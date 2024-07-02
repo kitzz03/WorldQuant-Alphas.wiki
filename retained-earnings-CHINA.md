@@ -1,4 +1,5 @@
 ranked_alpha=rank((rank(ts_delta(mdl175_retainedearningsps, 65)))*(rank(ts_delta(mdl175_salesexpensettm,65)))*(1+0.5*rank(-open+ts_sum(open,20)/20)));
+
 ranked_alpha 
 
 ![image](https://github.com/kitzz03/WorldQuant-Alphas/assets/97734586/5bbb9f25-f65d-4820-be23-938693736877)
