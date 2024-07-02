@@ -1,4 +1,5 @@
 a = ts_backfill(vec_avg(nws12_prez_4l),756);
+
 trade_when(ts_rank(volume,20)>0.55 , a , -1)
  
 ![image](https://github.com/kitzz03/WorldQuant-Alphas/assets/97734586/f84b3033-89fa-40ad-a93d-261becfb7b6b)
