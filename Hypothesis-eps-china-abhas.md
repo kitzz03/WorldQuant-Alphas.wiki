@@ -30,7 +30,7 @@ to make the idea more robust we tried amplifying the signal by selecting good co
 ![image](https://github.com/kitzz03/WorldQuant-Alphas/assets/122742809/3a503f13-404c-4272-9271-c46b4bd0446e)
 
 also we observed that stocks with increasing eps could be generating income because of increase in the stock market as a whole and also due to large volume of investors trading in the particular stock which could influence the overall sentiment regarding the company in the market boosting its income. therefore to remove the linear effects of long-term price changes and recent trading volume and isolate the effect of the fundamental momentum factor we neutralize the alpha with this market volatility. neutralised with price change of 1.5 years and mean log volume (sober the effects of volume changes) over a month.
-rank has range from 0 to 1 so to amplify the difference between good and bad companies we will apply signed power which further makes the alpha more robust.
+rank has range from 0 to 1 so to amplify the difference between good and bad companies we will apply signed power which further makes the alpha more robust, making stronger signals more pronounced while preserving the direction.
 ![image](https://github.com/kitzz03/WorldQuant-Alphas/assets/122742809/06da3ce7-4a9e-46d9-ae09-2543cdbde86a)
 
 
