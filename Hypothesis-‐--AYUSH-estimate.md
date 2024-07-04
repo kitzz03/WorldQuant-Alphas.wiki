@@ -14,7 +14,9 @@ Using comparision of estimated earnings per share over the past quater for a sto
 
 ## Datasets used:
 1 est_epsr : Estimated earning per share
+
 2 est_sales : Estimated sales
+
 3 sharesout : No. of shares
 
 ## Initial Alpha
