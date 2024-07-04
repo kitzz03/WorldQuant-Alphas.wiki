@@ -24,6 +24,7 @@ Using comparision of estimated earnings per share over the past quarter for a st
 b=open;
 a = (rank(ts_rank(est_epsr/b,60)));
 a
+
 Using comparision of estimated earnings per share over the past quater for a stock by itself we decide to take long positions on alphas which perform better .
 We divided our per share value with the price of stock in that day to make it represent the profit of a firm. We chose **open** value as the price of the stock so it can react to the most recent updates in the market as we trading in D0 market. At the end use rank operator to cross-sectionally rank the stocks . 
 
