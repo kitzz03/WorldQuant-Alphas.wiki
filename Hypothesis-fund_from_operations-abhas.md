@@ -36,6 +36,9 @@ Decay is zero as turnover is already low so we dont want to further reduce our t
 
 ## Answers to questions by judges:
 How do we know data is quaterly generated: We can see the turnover chart of the fundamental and it contains spikes every quarter
+
 performing best in market neutralisation: ??
+
 why is alpha not performing well in 2019: ?? (possible) stock market boom in 2019 following 2018 crash and , so all companies were performing well and it was not able to segregate them hence a stall, while in covid as well as in 2018 during crashes it was very easy to separate well performing companies from the other ones hence good alpha performance. https://www.cnbc.com/2019/12/31/the-stock-market-boomed-in-2019-heres-how-it-happened.html
+
 why one parameter is ranked yearly and other is ranked quaterly: ??
