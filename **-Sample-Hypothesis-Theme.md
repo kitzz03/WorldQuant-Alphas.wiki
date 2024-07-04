@@ -18,6 +18,9 @@ Some explanation of why such a setting is choosen
 
 possible explanation of areas where alpha has huge drawdown/ profit (jump)/ or is stagnant (no profit or loss for a large period)
 
+[what was happening to the US/CHN market at that time]
+
+
 image of initial pnl
 
 ## Improved Alpha
