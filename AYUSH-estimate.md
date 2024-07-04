@@ -20,7 +20,7 @@ Then for smoothing we used the *rank* operator. As earnings and sales together g
 
 Also as we had 2 ranks multipilied in our alpha we did (1+ rank) for better scalability and issues like multiplication with 0.
 
-Then group neutralized by cap so that the stocks are compared with ones in their category to ensure a better signal and then applied group_rank for further smoothing.    
+Then group neutralized by cap so that the stocks are compared with ones in their category to ensure a better signal and then applied group_rank for further smoothing as well as to remove outliers
 
 As analyst data represent future values of fundamentals we opted for industry neutralization.
  
