@@ -35,9 +35,6 @@ rank has range from 0 to 1 so to amplify the difference between good and bad com
 
 
 ## Answers to questions by judges:
-possible questions with answers which can be expected from the judges
-
-if you dont find answer to a specific question add the question and leave it blank, we will discuss together.
 _**why market neutralization**_  - because we wanted to reduce the effects of a growing market
 
 _**why decay so large = 15**_  - reduce the turnover from 15% to 8% which also improved fitness by a huge margin
