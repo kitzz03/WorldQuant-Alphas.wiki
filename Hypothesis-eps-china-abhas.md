@@ -42,7 +42,7 @@ _**why market neutralization**_  - because we wanted to reduce the effects of a 
 
 _**why decay so large = 15**_  - reduce the turnover from 15% to 8% which also improved fitness by a huge margin
 
-_**why 1.5 years and not 1 year**_
+_**why 1.5 years and not 1 year**_ - ???
 
 ## Links:
 https://pubsonline.informs.org/doi/full/10.1287/mnsc.2023.4904
