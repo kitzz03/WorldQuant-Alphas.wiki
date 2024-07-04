@@ -6,10 +6,12 @@ group = bucket(rank(cap), range = "0.1667,1,0.1667");
 
 group_rank(group_neutralize(a,group),group) 
 *SOURCES*
+
 Brain platform
 Investopedia article
 
 *HYPOTHESIS*
+
  Using comparision of estimated earnings per share over the past quater for a stock by itself we go long on the ones having better values than before.
 Then for smoothing we used the *rank* operator. As earnings and sales together go in hand in hand we tried to combine them by multiplying their per share value to indicate a better view of company.
 
