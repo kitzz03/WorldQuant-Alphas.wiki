@@ -39,6 +39,9 @@ _**4**_
 ## Links:
 links to sources research papers articles news etc.
 
+
+## Backstory:
+
 (optional)
 
 some quote
@@ -46,7 +49,5 @@ some quote
 something related to chess
 
 some book
-
-## Backstory:
 
 ## Further scope of improvement:
