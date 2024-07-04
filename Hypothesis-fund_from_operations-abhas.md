@@ -20,7 +20,22 @@ operating_expense: Quaterly operating expense
 
 ## Initial Alpha
 ts_rank(fnd6_fopo/debt_lt,252)
+
 ts_rank is taken for a year to account for the companies performance within a year.
+low turnover because of using fundamental data which is generated quaterly
+
+![image](https://github.com/kitzz03/WorldQuant-Alphas/assets/122742809/4a3e0acf-fe84-4185-aacc-57a2eda10cc1)
+
+## Improved Alpha
+Since we are considering well performing companies wrt their operations, a company with increasing profits can further improve the signal.
+Also grouping companies with similar market capitalization and ranking them also helps in improving the idea.
+"Birds of same feather flock together"
+Decay is zero as turnover is already low so we dont want to further reduce our turnover and lower our returns.
+
+![image](https://github.com/kitzz03/WorldQuant-Alphas/assets/122742809/92e70dcb-a926-4fda-ab4f-3ab69cf0cae9)
 
 ## Answers to questions by judges:
 How do we know data is quaterly generated: We can see the turnover chart of the fundamental and it contains spikes every quarter
+performing best in market neutralisation: ??
+why is alpha not performing well in 2019: ?? (possible) stock market boom in 2019 following 2018 crash and , so all companies were performing well and it was not able to segregate them hence a stall, while in covid as well as in 2018 during crashes it was very easy to separate well performing companies from the other ones hence good alpha performance. https://www.cnbc.com/2019/12/31/the-stock-market-boomed-in-2019-heres-how-it-happened.html
+why one parameter is ranked yearly and other is ranked quaterly: ??
