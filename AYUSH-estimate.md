@@ -5,6 +5,7 @@ a = (1+rank(ts_rank(est_epsr/b,60)))*(1+rank(ts_rank(est_sales/sharesout,60)));
 group = bucket(rank(cap), range = "0.1667,1,0.1667"); 
 
 group_rank(group_neutralize(a,group),group) 
+
 *SOURCES*
 
 Brain platform
