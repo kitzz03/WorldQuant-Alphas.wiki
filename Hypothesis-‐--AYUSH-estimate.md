@@ -1,0 +1,76 @@
+## Alpha
+
+b=open;
+
+a = (1+rank(ts_rank(est_epsr/b,60)))*(1+rank(ts_rank(est_sales/sharesout,60)));
+
+group = bucket(rank(cap), range = "0.1667,1,0.1667");
+
+group_rank(group_neutralize(a,group),group)
+
+## Hypothesis
+
+Using comparision of estimated earnings per share over the past quater for a stock by itself we go long on the ones having better values than before.
+
+## Datasets used:
+1 est_epsr : Estimated earning per share
+2 est_sales : Estimated sales
+3 sharesout : No. of shares
+
+## Initial Alpha
+
+b=open;
+a = (rank(ts_rank(est_epsr/b,60)));
+group = bucket(rank(cap), range = "0.1667,1,0.1667");
+group_neutralize(a,group)
+
+We divided our per share value with the price of stock in that day to make it represent the profit of a firm. We chose **open** value as the price of the stock so it can react to the most recent updates in the market as we trading in D0 market.Then for smoothing we used the rank operator and then using grouping by cap to neutralize. 
+
+![image](https://github.com/kitzz03/WorldQuant-Alphas/assets/97734586/a63389b7-3ea3-422c-8c54-60a3ed7faf87)
+![image](https://github.com/kitzz03/WorldQuant-Alphas/assets/97734586/89f01bce-c102-4460-83f4-2459a7b793a6)
+
+We see that the alpha shoots up lately but is not at very good initially. We need to do something to stabilize it initial phase.
+Some explanation of why such a setting is choosen
+
+## Improved Alpha
+b=open;
+
+a = (1+rank(ts_rank(est_epsr/b,60)))*(1+rank(ts_rank(est_sales/sharesout,60)));
+
+group = bucket(rank(cap), range = "0.1667,1,0.1667");
+
+group_rank(group_neutralize(a,group),group)
+
+As earnings and sales together go in hand in hand we tried to combine them by multiplying their per share value to indicate a better view of company and stabalize the signal in initial part.
+Also as we had 2 ranks multipilied in our alpha we did (1+ rank) for better scalability and issues like multiplication with 0.
+Then using group_rank  further for smoothing as well as to remove outliers that might generate due to combination of datasets.
+
+![image](https://github.com/kitzz03/WorldQuant-Alphas/assets/97734586/c54b681e-0203-422b-bfe3-10b20411520e)
+![image](https://github.com/kitzz03/WorldQuant-Alphas/assets/97734586/7c2cc960-7d58-42d1-82ce-b2a2c46f2001)
+
+## Answers to questions by judges:
+Reason for industry neutralization? 
+As analyst data represents fututre prediction of fundamental values we used industry neutralization( Learning from brain plat form). 
+
+if you dont find answer to a specific question add the question and leave it blank, we will discuss together.
+_**1**_  What can be reason for alpha performing bad in initial implementation? 
+_**2**_  Whys is rank(cap) used 
+
+
+
+
+## Links:
+links to sources research papers articles news etc.
+
+
+## Backstory:
+
+(optional)
+
+some quote
+
+something related to chess
+
+some book
+
+## Further scope of improvement:
