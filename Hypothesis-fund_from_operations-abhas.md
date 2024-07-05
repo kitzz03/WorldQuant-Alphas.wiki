@@ -60,6 +60,7 @@ china market pnl:
 
 proof of signed power:
 
+ffo ka expression sahi se samjho:
 
 ## Links:
 https://www.investopedia.com/terms/f/funds-operations-ffo-total-debt-ratio.asp
