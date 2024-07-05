@@ -9,3 +9,5 @@ ts_decay_exp_window(trade_when(ts_rank(volume,20)>0.5,beta,-1),5,factor=0.7)
 ![image](https://github.com/kitzz03/WorldQuant-Alphas/assets/97734586/017aa6c6-78ae-4dbf-b4d9-d400f51671ec)
 ![image](https://github.com/kitzz03/WorldQuant-Alphas/assets/97734586/ef1bfe48-23b7-4a6a-bae9-08a9a466cc6b)
 ![image](https://github.com/kitzz03/WorldQuant-Alphas/assets/97734586/28fd4580-7624-4d4c-ba51-b4f1ceee8627)
+
+
