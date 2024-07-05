@@ -46,7 +46,20 @@ _**performing best in market neutralisation:**_ ??
 
 **_why is alpha not performing well in 2019:_** ?? (possible) stock market boom in 2019 following 2018 crash and , so all companies were performing well and it was not able to segregate them hence a stall, while in covid as well as in 2018 during crashes it was very easy to separate well performing companies from the other ones hence good alpha performance. https://www.cnbc.com/2019/12/31/the-stock-market-boomed-in-2019-heres-how-it-happened.html
 
-**_why one parameter is ranked yearly and other is ranked quaterly:_** alpha looks to combine the long-term operational efficiency in handling debt with cash flow in addition to improving the signal with recent operational profitability, while also considering the relative size of companies to make more meaningful comparisons.
+**_why one parameter is ranked yearly and other is ranked quarterly:_** alpha looks to combine the long-term operational efficiency in handling debt with cash flow in addition to improving the signal with recent operational profitability, while also considering the relative size of companies to make more meaningful comparisons.
+
+why cashflow not used:
+
+reit companies:
+
+why not short term debt used:
+
+why recent operational profitability:
+
+china market pnl:
+
+proof of signed power:
+
 
 ## Links:
 https://www.investopedia.com/terms/f/funds-operations-ffo-total-debt-ratio.asp
