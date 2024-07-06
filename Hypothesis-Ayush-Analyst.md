@@ -94,7 +94,7 @@ Potential Distortion: These price movements may not necessarily reflect changes 
 Isolating Revisions Impact:
 
 Goal: By neutralizing earnings revisions with respect to money flow, the alpha signal aims to isolate the specific effect of changes in earnings expectations.
-Avoiding Confounding Effects: This ensures that the signal primarily captures the impact of earnings revisions rather than being distorted by the broader investor sentiment and market dynamics .
+Avoiding Confounding Effects: This ensures that the signal primarily captures the impact of earnings revisions rather than being distorted by the broader investor/institutional trader sentiment and market dynamics .
 Reasons for Neutralizing with Respect to Beta
 Controlling for Market Sensitivity:
 
