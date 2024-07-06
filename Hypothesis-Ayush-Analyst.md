@@ -18,6 +18,14 @@ Stocks with upwards earnings revision by analysts and high beta values can be se
 (Analysts may revise earnings estimates to reflect the changes in the expectations of the company’s performance in the future. This tends to occur following a better or worse than expected profit announcement or changes in the economic conditions.  Their recommendations can significantly affect share prices, with upgrades to EPS forecasts capable of pushing share prices higher. The change to earnings forecasts is known as earnings revision.)
 
  (“Do Earnings Revisions Matter in Asia” by S&P Global in December 2017 revealed that stock prices tend to move in the same direction as their earnings revisions in the majority of the Pan Asian markets)
+
+(Earnings forecasts are based on analysts' expectations of company growth and profitability. To [predict earnings](https://www.investopedia.com/articles/optioninvestor/11/predict-earnings-with-options.asp), most analysts build financial models that estimate prospective revenues and costs.
+
+Many analysts will incorporate top-down factors such as [economic growth rates](https://www.investopedia.com/terms/e/economicgrowthrate.asp), currencies and other [macroeconomic](https://www.investopedia.com/insights/macroeconomic-analysis/) factors that influence corporate growth. They use market research reports to get a sense of underlying growth trends. To understand the dynamics of the individual companies they cover, really good analysts will speak to customers, suppliers and competitors. The companies themselves offer earnings guidance that analysts build into the models.
+
+To predict revenues, analysts estimate sales volume growth and estimate the prices companies can charge for the products. On the cost side, analysts look at expected changes in the costs of running the business. Costs include wages, materials used in production, marketing and sales costs, interest on loans, etc.
+
+Analysts' forecasts are critical because they contribute to investors' [valuation models](https://www.investopedia.com/articles/fundamental-analysis/11/choosing-valuation-methods.asp). Institutional investors, who can move markets due to the volume of assets they manage, follow analysts at big brokerage houses to varying degrees.)
 ## Datasets used:
 mdl175_darev: Changes of forecast earnings by analyst
 
