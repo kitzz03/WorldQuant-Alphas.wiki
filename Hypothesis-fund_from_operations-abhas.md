@@ -13,6 +13,10 @@ Companies that generate high income from operations compared to their debt, may 
 
 If the funds from operations increases with time it indicates company is doing well and lowering of the long term debt further strengthens this belief.
 
+sh
+The FFO represents the operating performance and takes net income, depreciation, amortization, and losses on property sales into account while factoring out any interest income and gains from property sales
+
+
 ## Datasets used:
 fnd6_fopo : Funds from operations
 
