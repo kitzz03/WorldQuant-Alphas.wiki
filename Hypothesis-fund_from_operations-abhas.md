@@ -13,9 +13,6 @@ Companies that generate high income from operations compared to their debt, may 
 
 If the funds from operations increases with time it indicates company is doing well and lowering of the long term debt further strengthens this belief.
 
-sh
-The FFO represents the operating performance and takes net income, depreciation, amortization, and losses on property sales into account while factoring out any interest income and gains from property sales
-
 
 ## Datasets used:
 fnd6_fopo : Funds from operations
@@ -68,3 +65,22 @@ ffo ka expression sahi se samjho:
 
 ## Links:
 https://www.investopedia.com/terms/f/funds-operations-ffo-total-debt-ratio.asp
+
+
+FFO is distinct from cash flow in the sense that it does not involve all types of cash flow, but only what it generates from core operations.
+
+The FFO represents the operating performance and takes net income, depreciation, amortization, and losses on property sales into account while factoring out any interest income and gains from property sales.
+
+The fund from operations figure does not account for cash flows that are generated from or expended for financing activities like interest income or expense, respectively.
+
+One of the essential reasons why FFO is explicitly used for REITs over EPS is the inclusion of depreciation and amortisation.
+
+Operating profit is the revenue a company generates in excess of the operational costs and depreciation & amortization recorded in an accounting period.
+
+In other words, it accounts for all the income and expenses stemming from an organization’s core business operations that are essential to keep the company functioning.
+
+Therefore, it does not include any income or expense born out of ancillary activities like investments, loans, debts, etc. It presents a clear picture of a company’s efficiency, both administrative and managerial, in handling its core business operations.
+
+Analysts and investors utilize a company’s operating profit to determine its profitability through operational activities.
+
+In some cases, operating profit is also cited as Earnings before Interest and Tax (EBIT). However, EBIT includes income arising from non-operational activities as well. Thus, the terms EBIT and operating profit can only be used interchangeably if a company does not have any non-operating revenue like interest earned from investments.
