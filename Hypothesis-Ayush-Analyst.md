@@ -1,6 +1,9 @@
 https://help.stockdoctor.com.au/hc/en-us/articles/4409959355791-What-is-the-value-in-Earnings-Revisions-under-Golden-Rule-3-Outlook-and-Active-Risks#:~:text=Analysts%20may%20revise%20earnings%20estimates,changes%20in%20the%20economic%20conditions.
 
 https://www.investopedia.com/articles/stocks/06/earningsforecasts.asp
+
+https://corporatefinanceinstitute.com/resources/valuation/what-is-beta-guide/
+
 ## Alpha
 
 a = vector_neut((rank(mdl175_darev)),(1+rank(mdl175_moneyflow20)))*(1+rank(mdl175_beta20));
