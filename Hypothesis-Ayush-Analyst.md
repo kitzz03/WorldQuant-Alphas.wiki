@@ -76,6 +76,7 @@ some book
 
 With so many investors watching consensus numbers, the difference between actual and consensus [earnings](https://www.investopedia.com/terms/e/earnings.asp) is perhaps the single most important factor driving share-price performance over the short term.)
 
+group_zscore: the alpha to reduce weight concentration i.e, remove outliers
 
 ### ChatGPT:
 Reasons for Neutralizing with Respect to Money Flow
