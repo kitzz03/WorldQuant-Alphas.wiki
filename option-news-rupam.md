@@ -111,3 +111,55 @@ Long-term liabilities are obligations that are due for repayment over periods lo
 
 
 The number of shares issued and outstanding is a more relevant measure than shareholder equity for certain purposes, such as dividends and [earnings per share](https://www.investopedia.com/terms/e/eps.asp) (EPS). This measure excludes Treasury shares, which are stock shares owned by the company itself.
+
+
+Take the equity at the onset of the accounting period, add or subtract any equity infusions (such as adding cash from shares issued or subtracting cash used for treasury purchases), add net income, subtract all cash dividends paid out and any net losses, and what you have left is the shareholder equity for that period.
+
+BVPS =  (Total Equity − Preferred Equity)/Total Shares Outstanding
+
+![image](https://github.com/kitzz03/WorldQuant-Alphas/assets/122742809/9719abb6-888f-4bd6-9b31-f599e3b20378)
+Equity Market Value vs. Book Value
+Due to accounting procedures, the [market value of equity](https://www.investopedia.com/terms/m/market-value-of-equity.asp) is typically higher than a security's book value, resulting in a P/B ratio above 1.0. During times of low earnings, a company's P/B ratio can dive below a value of 1.0.
+
+For example, in most cases, companies must expense [research and development](https://www.investopedia.com/terms/r/randd.asp) costs, reducing book value because this includes the expenses on the balance sheet. However, these R&D outlays can create unique production processes for a company or result in new patents that can bring royalty revenues.
+
+While accounting principles favor a conservative approach in capitalizing costs, market participants may raise the stock price because of such R&D efforts, resulting in wide differences between the market and book values of equity.
+
+Another way to increase BVPS is to repurchase common stock from shareholders and many companies use earnings to buy back shares.?
+ChatGPT
+Yes, repurchasing common stock can increase the Book Value Per Share (BVPS) and is a common practice among companies. Let's break down how and why this works:
+
+Book Value Per Share (BVPS)
+BVPS is calculated as follows:
+BVPS
+=
+Total Shareholders’ Equity
+−
+Preferred Equity
+Number of Outstanding Common Shares
+BVPS= 
+Number of Outstanding Common Shares
+Total Shareholders’ Equity−Preferred Equity
+​
+ 
+
+How Share Repurchases Increase BVPS
+When a company repurchases its common stock, it reduces the number of outstanding shares. Here's the effect this has on BVPS:
+
+Reduction in Outstanding Shares: By buying back shares, the total number of outstanding shares decreases.
+Impact on Shareholders' Equity: The repurchase is typically done using the company's retained earnings or cash reserves, which reduces the total shareholders' equity. However, this reduction is often less significant compared to the decrease in the number of shares.
+
+
+Some investors believe that the P/B ratio is a forward-looking metric that reflects a company's future cash flows.
+
+However, when you look at the information used to calculate the P/B ratio, the factors used are the price investors are willing to pay currently, the number of shares issued by a company, and values from a balance sheet that reflect data from the past. Thus, the ratio isn't forward-looking and doesn't predict or indicate future cash flows.
+
+The P/B ratio also provides a valuable reality check for investors seeking [growth at a reasonable price](https://www.investopedia.com/terms/g/garp.asp). It is often evaluated with [return on equity](https://www.investopedia.com/terms/r/returnonequity.asp) (ROE), a reliable growth indicator. Large discrepancies between the P/B ratio and ROE often raise a red flag for investors. 
+
+Overvalued growth stocks frequently show a combination of low ROE and high P/B ratios. Properly valued stocks have ROE and P/B ratios that grow somewhat similarly because stocks that generate higher returns tend to attract investors and increase demand, thus increasing the stock's market price.
+​
+Price-to-Book (P/B) Ratio?
+Many investors use the price-to-book ratio (P/B ratio) to compare a firm's market capitalization to its book value and locate undervalued companies. This ratio is calculated by dividing the company's current stock price per share by its book value per share (BVPS).
+
+
+As with most ratios, the P/B ratio varies by industry. A company should be compared with similarly structured companies in similar industries; otherwise, the comparison results could be misleading.
