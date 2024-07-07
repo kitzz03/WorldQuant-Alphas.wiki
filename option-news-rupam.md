@@ -206,3 +206,41 @@ As with most ratios, the P/B ratio varies by industry. A company should be compa
 The price-to-book ratio may not be as useful when evaluating the stock of a company with fewer tangible assets on its balance sheets, such as services firms and software development companies.
 
 
+Why Use PCR Volume Over 120 Days?
+The choice of using the Put-Call Ratio (PCR) based on volume over a 120-day period in the alpha signal can be attributed to several reasons that enhance the robustness and reliability of the trading strategy. Let's explore these reasons in detail:
+
+1. Balancing Sensitivity and Stability
+Sensitivity to Market Sentiment:
+
+Short-Term Trends: A 120-day period captures medium-term market sentiment, reflecting more stable trends compared to shorter periods (e.g., 30 days) which may be too sensitive to temporary market fluctuations.
+Smoothness: It helps to smooth out short-term noise and anomalies that might affect shorter periods.
+Stability of the Signal:
+
+Long-Term Trends: While still responsive, a 120-day period is long enough to capture underlying market trends without being overly reactive to daily volatility.
+Reduced Noise: It reduces the impact of short-term spikes and provides a more stable measure of sentiment.
+2. Relevance of Option Trading Volume
+Option Volume as a Sentiment Indicator:
+
+Immediate Sentiment: Trading volume in options markets is a direct indicator of trader sentiment. High put volume may indicate bearish sentiment, while high call volume may indicate bullish sentiment.
+Liquidity Insights: Trading volumes provide insights into market liquidity and investor activity levels.
+Comprehensive Data Over 120 Days:
+
+Behavior Patterns: Analyzing volume over a longer period like 120 days captures investor behavior and sentiment over various market conditions, including earnings seasons, economic announcements, and geopolitical events.
+3. Avoiding Overreaction
+Mitigating Short-Term Volatility:
+
+Day-to-Day Fluctuations: Using a shorter window might lead to overreactions to short-term events, leading to potentially less reliable trading signals.
+Event Impact: A 120-day window mitigates the impact of single-day events, ensuring the signal reflects more consistent sentiment trends.
+Reducing Noise:
+
+Less Reactive to Outliers: A longer period smoothens outlier data points that might skew results in shorter timeframes, leading to more reliable alpha generation.
+4. Historical Performance and Empirical Evidence
+Empirical Support:
+Backtesting Results: Historical backtesting often shows that a 120-day period for PCR volume strikes a good balance between capturing relevant sentiment and avoiding excessive noise.
+Market Adaptation: Strategies developed through empirical research often find that medium-term periods (e.g., 120 days) provide optimal performance metrics in terms of risk-adjusted returns.
+5. Strategic Alignment
+Trading Strategy Fit:
+Medium-Term Strategies: A 120-day PCR volume fits well with medium-term trading strategies that aim to capitalize on sentiment trends over several months.
+Alpha Stability: It ensures that the alpha signal remains stable and reliable, aligning with the strategic goals of reducing turnover and enhancing predictability.
+Summary
+Using PCR volume over a 120-day period provides a balanced approach that captures medium-term sentiment trends while reducing the impact of short-term noise and volatility. This period is long enough to smooth out day-to-day fluctuations and provide a stable and reliable sentiment indicator, aligning well with medium-term trading strategies that rely on consistent and robust alpha signals. The choice of this period is supported by empirical evidence and historical performance, making it an effective component of the trading strategy.
