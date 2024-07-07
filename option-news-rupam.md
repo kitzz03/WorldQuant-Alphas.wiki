@@ -18,6 +18,9 @@ Book value per share:
 Book value per share (BVPS) takes the ratio of a firm's common equity divided by its number of shares outstanding. 
 
 
+![WhatsApp Image 2024-07-07 at 22 05 26_dbfc741c](https://github.com/kitzz03/WorldQuant-Alphas/assets/97734586/8411e1c0-b03f-498e-9b08-174ecbe2d3c9)
+
+
 
 Put-Call Ratio (PCR) Components
 PCR Based on Volume (pcr_vol_120):
