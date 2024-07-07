@@ -163,3 +163,5 @@ Many investors use the price-to-book ratio (P/B ratio) to compare a firm's marke
 
 
 As with most ratios, the P/B ratio varies by industry. A company should be compared with similarly structured companies in similar industries; otherwise, the comparison results could be misleading.
+
+The price-to-book ratio may not be as useful when evaluating the stock of a company with fewer tangible assets on its balance sheets, such as services firms and software development companies.
