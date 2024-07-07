@@ -17,6 +17,45 @@ Book value per share:
 
 Book value per share (BVPS) takes the ratio of a firm's common equity divided by its number of shares outstanding. 
 
+
+
+Put-Call Ratio (PCR) Components
+PCR Based on Volume (pcr_vol_120):
+
+Definition: The ratio of the trading volume of put options to call options over the past 120 days.
+Indicator: High PCR can indicate bearish sentiment, while low PCR can indicate bullish sentiment.
+Responsiveness: More responsive to short-term changes in market sentiment because trading volumes can fluctuate significantly on a daily basis.
+PCR Based on Open Interest (pcr_open_interest_120):
+
+Definition: The ratio of the open interest (total number of outstanding contracts) of put options to call options over the past 120 days.
+Indicator: Also reflects market sentiment but is less sensitive to daily fluctuations because open interest changes more slowly.
+Lagging Indicator: Tends to be more of a lagging indicator as it represents longer-term commitments by market participants.
+Performance Differences
+Sensitivity to Market Sentiment:
+
+Volume PCR (pcr_vol_120):
+Immediate Reaction: More sensitive to immediate changes in market sentiment, providing quicker signals.
+Short-Term Fluctuations: Captures short-term investor behavior and sentiment, which can be more volatile and provide timely trading signals.
+Open Interest PCR (pcr_open_interest_120):
+Delayed Reaction: Changes more slowly as it reflects longer-term positions.
+Stable Indicator: Less responsive to short-term sentiment changes, potentially missing quick market movements.
+Relevance to Trading Strategy:
+
+Volume PCR:
+Timely Information: Aligns better with short-term trading strategies that rely on quick adjustments to market sentiment.
+Signal Strength: Provides stronger and more immediate signals, enhancing the alpha's responsiveness.
+Open Interest PCR:
+Lagging Information: Better suited for longer-term strategies where stable, less frequent signals are preferred.
+Signal Delay: The lag in signal strength may lead to missed opportunities in a fast-moving market.
+Market Conditions:
+
+Volume PCR:
+Volatile Markets: Performs better in volatile or rapidly changing market conditions where sentiment shifts quickly.
+Open Interest PCR:
+Stable Markets: May perform better in stable, trend-following markets where longer-term positions are more relevant.
+Summary
+The pcr_vol_120 likely performs better than pcr_open_interest_120 in this alpha strategy because it is more sensitive to short-term changes in market sentiment, providing timely and actionable signals. The pcr_open_interest_120 is a lagging indicator and less responsive to immediate market shifts, which can result in slower and less effective trading signals in a strategy that relies on quick reactions to market sentiment changes.
+
 Book value of equity per share effectively indicates a firm's net asset value (total assets - total liabilities) on a per-share basis. 
 
 When a stock is undervalued, it will have a higher book value per share in relation to its current stock price in the market. 
