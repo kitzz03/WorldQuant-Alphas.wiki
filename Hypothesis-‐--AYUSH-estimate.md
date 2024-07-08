@@ -108,5 +108,25 @@ https://www.investopedia.com/ask/answers/031815/how-are-three-major-financial-st
 Also referred to as the statement of financial position, a company's balance sheet provides information on what the company is worth from a book value perspective.
 A company's income statement provides details on the revenue a company earns and the expenses involved in its operating activities.
 The cash flow statement provides a view of a company’s overall liquidity by showing cash transaction activities.
-![image](https://github.com/kitzz03/WorldQuant-Alphas/assets/122742809/dfcfdf68-de8b-4d0c-aad7-a2e2c38edda5)
+![image](https://github.com/kitzz03/WorldQuant-Alphas/assets/122742809/a9639fa2-4150-4cca-8c78-b9c2e093d057)
 https://www.wallstreetprep.com/knowledge/how-are-the-three-financial-statements-linked/
+
+The Income Statement
+A company's [income statement](https://www.investopedia.com/terms/i/incomestatement.asp) provides details on the revenue a company earns and the expenses involved in its operating activities. Overall, it provides more granular detail on the holistic operating activities of a company. Broadly, the income statement shows the direct, indirect, and capital expenses a company incurs.
+
+Starting with direct, the top line reports the level of revenue a company earned over a specific time frame. It then shows the expenses directly related to earning that revenue. Direct expenses are generally grouped into [cost of goods sold](https://www.investopedia.com/terms/c/cogs.asp) or cost of sales, which represents direct wholesale costs. Costs of sales are subtracted from revenue to arrive at gross profit. Gross profit is then often analyzed in comparison to total sales to identify a company’s gross profit margin.
+
+Indirect expenses are also an important part of the income statement. Indirect expenses form a second category and show all costs indirectly associated with the revenue-generating activities of a firm. These costs can include salaries, general and administrative expenses, research and development, and depreciation and amortization. Together these indirect expenses are subtracted from gross profit to identify operating income.
+
+The final category on the income statement factors in capital expenses. The last expenses to be considered here include interest, tax, and extraordinary items. The subtraction of these items results in the bottom line net income or the total amount of earnings a company has achieved.
+
+Offering a great deal of transparency on the company’s operating activities, the income statement is also a key driver of the company’s other two financial statements. Net income at the end of a period becomes part of the company’s stockholders' equity as retained earnings. Net income is also carried over to the cash flow statement where it serves as the top line item for operating activities. Sales booked during the period are also added to the company’s short-term assets as accounts receivable.
+
+On the income statement, analysts will typically be looking at a company’s profitability. Therefore, key ratios used for [analyzing the income statement](https://www.investopedia.com/articles/investing/053115/look-these-red-flags-income-statement.asp) include gross margin, operating margin, and net margin as well as tax ratio efficiency and interest coverage.
+Amortization is the practice of spreading an intangible asset's cost over that asset's useful life.
+Depreciation is the expensing a fixed asset as it is used to reflect its anticipated deterioration.
+Examples of intangible assets that are expensed through amortization include patents, [trademarks](https://www.investopedia.com/terms/t/trademark.asp), franchise agreements, [copyrights](https://www.investopedia.com/terms/c/copyright.asp), costs of issuing bonds to raise capital, and organizational costs.
+Some examples of fixed or tangible assets that are commonly depreciated include buildings, equipment, office furniture, vehicles, and machinery.
+4
+
+Unlike intangible assets, tangible assets may have some value when the business no longer has a use for them. For this reason, depreciation is calculated by subtracting the asset's [salvage value](https://www.investopedia.com/terms/s/salvagevalue.asp) or resale value from its original cost. The difference is depreciated evenly over the years of the expected life of the asset. In other words, the depreciated amount expensed in each year is a [tax deduction](https://www.investopedia.com/terms/t/tax-deduction.asp) for the company until the useful life of the asset has expired.
