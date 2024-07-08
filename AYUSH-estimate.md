@@ -27,3 +27,8 @@ As analyst data represent future values of fundamentals we opted for industry ne
 ![image](https://github.com/kitzz03/WorldQuant-Alphas/assets/97734586/b3acab3f-7d1a-48e5-9562-0eb877849ff1)
 ![image](https://github.com/kitzz03/WorldQuant-Alphas/assets/97734586/6631702c-054b-4409-a6bf-4c4979652919)
 ![image](https://github.com/kitzz03/WorldQuant-Alphas/assets/97734586/c58d4ffb-60b0-4222-b0c5-e3ad00ec838c)
+
+
+
+![image](https://github.com/kitzz03/WorldQuant-Alphas/assets/97734586/425d1ebc-3b4a-4e08-bab3-2fcb4a401031)
+
