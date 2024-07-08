@@ -78,3 +78,9 @@ something related to chess
 some book
 
 ## Further scope of improvement:
+
+
+
+
+=========================================================================================
+"Birds of same feather flock together" - group neutralize
