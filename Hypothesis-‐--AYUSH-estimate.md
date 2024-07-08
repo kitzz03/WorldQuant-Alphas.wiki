@@ -83,4 +83,30 @@ some book
 
 
 ================================================================================
+low turnover because of using fundamental data which is generated quaterly as seen from the turnover chart having spikes at regular intervals
+
 "Birds of same feather flock together" - group neutralize
+
+https://www.investopedia.com/terms/o/outstandingshares.asp
+
+The term outstanding shares refers to a company's stock currently held by all its [shareholders](https://www.investopedia.com/terms/s/shareholder.asp). Outstanding shares include share blocks held by institutional investors and restricted shares owned by the company’s officers and insiders. These shares appear on a company’s [balance sheet](https://www.investopedia.com/terms/b/balancesheet.asp) under Capital Stock. A company's number of outstanding shares is not static and may fluctuate wildly over time. Outstanding shares are used to calculate key metrics for companies.
+
+As noted above, a company's outstanding shares are those that are held by its shareholders. Any [authorized shares](https://www.investopedia.com/terms/a/authorizedstock.asp) that are held by or sold to a corporation’s shareholders, exclusive of [treasury stock](https://www.investopedia.com/terms/t/treasurystock.asp) which is held by the company itself, are known as outstanding shares.1
+Cornell University, Legal Information Institute. "[Outstanding Stock](https://www.law.cornell.edu/wex/outstanding_stock)."
+
+Put simply, the number of shares outstanding represents the amount of stock on the open market, including those held by:
+
+Individual investors
+Institutional investors
+Restricted shares held by insiders and company officers
+
+
+In addition to listing outstanding shares or capital stock on the company’s balance sheet
+
+https://www.investopedia.com/ask/answers/031815/how-are-three-major-financial-statements-related-each-other.asp
+
+Also referred to as the statement of financial position, a company's balance sheet provides information on what the company is worth from a book value perspective.
+A company's income statement provides details on the revenue a company earns and the expenses involved in its operating activities.
+The cash flow statement provides a view of a company’s overall liquidity by showing cash transaction activities.
+![image](https://github.com/kitzz03/WorldQuant-Alphas/assets/122742809/dfcfdf68-de8b-4d0c-aad7-a2e2c38edda5)
+https://www.wallstreetprep.com/knowledge/how-are-the-three-financial-statements-linked/
