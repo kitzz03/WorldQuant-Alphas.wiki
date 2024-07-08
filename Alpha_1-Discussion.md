@@ -1,1 +1,1 @@
-blehh
+![image](https://github.com/kitzz03/WorldQuant-Alphas/assets/97734586/22be61b7-130c-46bc-a181-f7c27a857530)
