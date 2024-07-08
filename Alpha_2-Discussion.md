@@ -1,1 +1,1 @@
-Bruh
+[Bruh](https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/avoiding-the-consensus-earnings-trap)
