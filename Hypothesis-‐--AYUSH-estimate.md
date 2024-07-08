@@ -145,3 +145,15 @@ In the above example, if the reporting periods were each half of a year, the res
 
 
 Earnings per share (EPS) is a measure of a company's profitability that indicates how much profit each outstanding share of common stock has earned. It's calculated by dividing the company's net income by the total number of outstanding shares.
+
+Like other financial metrics, earnings per share is most valuable when compared against competitor metrics, companies of the same industry, or across a period of time.
+
+
+In general business operations, sales refer to any transactions where money or value is exchanged for the ownership of a good or entitlement to a service. In an accounting context, sales refers to a company's revenue earned from the sales of products or services (net sales).
+
+https://www.investopedia.com/ask/answers/122214/what-difference-between-revenue-and-sales.asp
+
+
+Such sources are dividends, rent, fees, donations, royalty, the sale of old assets, interest, etc. Whenever income or revenue is obtained from the normal tasks activities or operations (essential exercises) of business, it is known as sales income (working income). Then again, income from different sources is called non-working income or non-operating revenue.
+
+Income can be different for the services and products industry; for example, an assembling firm will procure the greatest piece of its income from the offer or sale of products. Conversely, service delivering firms like a beauty parlour will get the most extreme piece of their income from conveying administrations to clients.
