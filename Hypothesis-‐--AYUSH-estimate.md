@@ -157,3 +157,7 @@ https://www.investopedia.com/ask/answers/122214/what-difference-between-revenue-
 Such sources are dividends, rent, fees, donations, royalty, the sale of old assets, interest, etc. Whenever income or revenue is obtained from the normal tasks activities or operations (essential exercises) of business, it is known as sales income (working income). Then again, income from different sources is called non-working income or non-operating revenue.
 
 Income can be different for the services and products industry; for example, an assembling firm will procure the greatest piece of its income from the offer or sale of products. Conversely, service delivering firms like a beauty parlour will get the most extreme piece of their income from conveying administrations to clients.
+
+Market Reactions: Volatile stocks tend to have more exaggerated market reactions to news and earnings reports. When these stocks report earnings or sales that deviate significantly from expectations, their prices move more dramatically compared to less volatile stocks. The alpha factor you use, which relies on the ranking of fundamental metrics, is better at capturing these sharp movements and translating them into profitable signals.
+You
+Rapid Information Flow: High trade volume stocks are often more closely followed by analysts, institutional investors, and the media. This means that information about these stocks is disseminated and reflected in prices more quickly.
