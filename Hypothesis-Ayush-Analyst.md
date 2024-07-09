@@ -36,6 +36,11 @@ mdl175_darev: Changes of forecast earnings by analyst
 
 (So, why does the investment community focus on earnings, rather than other metrics such as sales or cash flow? Any finance professor will tell you the only proper way to value a stock is to predict the long-term [free cash flows](https://www.investopedia.com/terms/f/freecashflow.asp) of a company, discount those free cash flows to the present day and divide by the number of shares. But this is much easier said than done, so investors often shortcut the process by using accounting earnings as a "good enough" substitute for free cash flow. Accounting earnings certainly are a much better proxy for free cash flow than sales. Besides, accounting earnings are fairly well defined and public companies' earnings statements must go through rigorous accounting audits before they are released. As a result, the investment community views earnings as a fairly reliable, not to mention convenient, measure. (To read more, see: [Getting The Real Earnings](https://www.investopedia.com/ask/answers/070114/what-formula-calculating-earnings-share-eps.asp).)
 
+https://www.investopedia.com/terms/f/freecashflow.asp
+
+For example, assume that a company made $50,000,000 per year in net income each year for the last decade. On the surface, that seems stable. But what if FCF was dropping over the last two years as inventories were rising (outflow), customers started to delay payments (inflow), and vendors began demanding faster payments (outflow)? In this situation, FCF would reveal a serious financial weakness that wouldn’t be apparent from an examination of the income statement.
+
+
 mdl175_moneyflow20: 20-day money flow 
 (Money flow is calculated by averaging the high, low and [closing prices](https://www.investopedia.com/terms/c/closingprice.asp), and multiplying by the daily volume. Comparing that result with the number for the previous day tells traders whether money flow was positive or negative for the current day. Positive money flow indicates that prices are likely to move higher, while negative money flow suggests prices are about to fall.)
 
