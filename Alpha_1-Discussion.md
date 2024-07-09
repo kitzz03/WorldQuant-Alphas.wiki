@@ -170,3 +170,31 @@ Income can be different for the services and products industry; for example, an 
 Market Reactions: Volatile stocks tend to have more exaggerated market reactions to news and earnings reports. When these stocks report earnings or sales that deviate significantly from expectations, their prices move more dramatically compared to less volatile stocks. The alpha factor you use, which relies on the ranking of fundamental metrics, is better at capturing these sharp movements and translating them into profitable signals.
 You
 Rapid Information Flow: High trade volume stocks are often more closely followed by analysts, institutional investors, and the media. This means that information about these stocks is disseminated and reflected in prices more quickly.
+
+Example Scenarios
+Company A: Tech Company
+
+GAAP Earnings: $50 million
+Non-GAAP Adjustments:
+Exclude $5 million in stock-based compensation.
+Exclude $3 million in restructuring charges.
+Non-GAAP Earnings: $58 million
+Company B: Manufacturing Firm
+
+GAAP Earnings: $30 million
+Non-GAAP Adjustments:
+Exclude $2 million in depreciation and amortization.
+Exclude $4 million in litigation settlement costs.
+Non-GAAP Earnings: $36 million
+Company C: Retail Chain
+
+GAAP Earnings: $20 million
+Non-GAAP Adjustme
+Company C: Retail Chain
+
+GAAP Earnings: $20 million
+Non-GAAP Adjustments:
+Exclude $1 million in asset write-downs.
+Exclude $2 million in acquisition-related costs.
+Exclude $3 million from a one-time gain on the sale of a property.
+Non-GAAP Earnings: $26 million
