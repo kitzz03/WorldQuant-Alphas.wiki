@@ -183,3 +183,12 @@ Delay-0: An earnings revision is announced, indicating a significant upward revi
 Delay-1: In a delay-1 setting, the same earnings revision is observed one period later. By then, the market may have already adjusted to the new information, and the stock price may have already moved, reducing the potential for excess returns.
 Summary
 The better performance of the alpha in delay-0 settings compared to delay-1 can be attributed to the immediacy and timeliness of information usage, allowing the model to react swiftly to new information and capture short-term market inefficiencies. The delay-1 setting introduces a lag that can result in missed opportunities and less optimal trading decisions, as the market may have already absorbed and reflected the new information by the time the trades are executed.
+
+
+## CAPM
+https://www.investopedia.com/terms/c/capm.asp
+
+The capital asset pricing model, or CAPM, is a financial model that calculates the expected rate of return for an asset or investment.
+CAPM does this by using the expected return on both the market and a risk-free asset, and the asset’s correlation or sensitivity to the market (beta).
+![image](https://github.com/kitzz03/WorldQuant-Alphas/assets/122742809/427d24f7-847e-4166-9a16-2776cebe0871)
+The CAPM seeks to gauge whether a stock's current price is consistent with its likely return.
