@@ -198,3 +198,6 @@ Exclude $1 million in asset write-downs.
 Exclude $2 million in acquisition-related costs.
 Exclude $3 million from a one-time gain on the sale of a property.
 Non-GAAP Earnings: $26 million
+
+
+why initial signal is performing late?
