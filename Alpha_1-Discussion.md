@@ -108,7 +108,7 @@ Put simply, the number of shares outstanding represents the amount of stock on t
 Individual investors
 Institutional investors
 Restricted shares held by insiders and company officers
-
+If a company considers its stock to be undervalued, it has the option to institute a repurchase program. In this case, it buys back shares of its own stock. In an effort to increase the [market value](https://www.investopedia.com/terms/m/marketvalue.asp) of remaining shares and elevate overall earnings per share, the company may reduce the number of shares outstanding by repurchasing or buying back those shares, thus [taking them off the open market](https://www.investopedia.com/ask/answers/050115/whats-difference-between-capital-stock-and-treasury-stock.asp).
 
 In addition to listing outstanding shares or capital stock on the company’s balance sheet
 
